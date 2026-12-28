@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.hex binary
+*.wasm binary
+*.xz binary

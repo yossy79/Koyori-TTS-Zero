@@ -1,0 +1,7 @@
+Koyori-TTS Large
+Copyright 2026 yossy and Koyori-TTS Large contributors
+
+The Apache License 2.0 applies to original project code as described in
+LICENSING.md. Model data and audio are excluded and covered separately by
+LICENSE-model.md and NOTICE.md. See notices/README.md for dependency and
+corpus credits. Mecari retains its own Apache-2.0 terms and notices.

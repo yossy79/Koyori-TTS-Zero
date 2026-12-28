@@ -1,0 +1,31 @@
+name: Verify Zero
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  uno:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Install pinned Arduino AVR toolchain
+        run: |
+          url=https://downloads.arduino.cc/tools/avr-gcc-7.3.0-atmel3.6.1-arduino7-x86_64-pc-linux-gnu.tar.bz2
+          curl --fail --location --retry 3 "$url" -o "$RUNNER_TEMP/avr.tar.bz2"
+          echo "bd8c37f6952a2130ac9ee32c53f6a660feb79bee8353c8e289eb60fdcefed91e  $RUNNER_TEMP/avr.tar.bz2" | sha256sum --check
+          mkdir "$RUNNER_TEMP/avr-kit"
+          tar -xjf "$RUNNER_TEMP/avr.tar.bz2" -C "$RUNNER_TEMP/avr-kit" --strip-components=1
+      - name: Build AVR and host, compare the checked-in image
+        run: python3 tools/build.py all --bin "$RUNNER_TEMP/avr-kit/bin" --verify
+      - name: Check text, phone input and output
+        run: python3 tests/test_host.py
+      - name: Run the UART and PWM simulation
+        run: node tests/avr.mjs

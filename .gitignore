@@ -1,0 +1,16 @@
+/build/
+/.mecari/
+__pycache__/
+*.py[cod]
+.venv/
+*.wav
+*.u8
+*.bin
+*.elf
+*.o
+*.map
+*.log
+.env
+.DS_Store
+Thumbs.db
+.ruff_cache/

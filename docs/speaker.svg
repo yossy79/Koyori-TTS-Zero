@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800">
+<title>UNO R3 D9 → 2SC1815L × 2 → 8 Ω スピーカー</title>
+<desc>二つのベースに同じ信号を入れ、二つのエミッタから個別の68Ωを経て合流し、電解コンデンサでスピーカーを直流から切り離す。</desc>
+<style>
+text{font-family:Arial,"Yu Gothic UI","Meiryo",sans-serif;fill:#142e41;font-size:22px;font-weight:600}
+.w{stroke:#096f70;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.r{stroke:#233c50;stroke-width:3;fill:#fff7df;rx:4}
+.g{stroke:#566b79;stroke-width:3;fill:none;stroke-linecap:round}
+.dim{font-size:18px;fill:#526676}.red{fill:#b44427}.gray{fill:#526676}.t{font-size:30px;font-weight:700}
+</style>
+<rect width="1280" height="800" fill="#fff"/>
+<path d="M34 97H1246M34 705H1246" stroke="#c7d5d9" stroke-width="2"/>
+<text x="38" y="49" class="t">Koyori-TTS Zero　｜　UNO R3 と 8 Ω スピーカー</text>
+<text x="40" y="80" class="dim">2SC1815L × 2　　抵抗 330 Ω × 1・68 Ω × 4　　コンデンサ 0.1 µF × 1・220 µF × 1</text>
+<defs>
+<g id="ground">
+<path class="g" d="M-20 0H20 M-12 8H12 M-5 16H5"/>
+<text y="42" text-anchor="middle" class="dim">GND</text></g>
+<g id="branch">
+<path class="w" d="M0 0 H80 M215 0H510 M270 0 V37 M270 105V127"/>
+<path d="M147 -48V-75" fill="none" stroke="#b44427" stroke-width="4"/>
+<text x="147" y="-84" class="red" text-anchor="middle">5V</text>
+<rect x="80" y="-48" width="135" height="95" rx="14" fill="#e7f5f5" stroke="#096f70" stroke-width="3"/>
+<text x="147" y="-19" text-anchor="middle">C</text>
+<text x="90" y="7">B</text><text x="191" y="7">E</text>
+<rect x="348" y="-16" width="100" height="32" class="r"/>
+<text x="398" y="8" text-anchor="middle">68 Ω</text>
+<circle cx="270" cy="0" r="7" fill="#096f70"/>
+<rect x="255" y="37" width="30" height="68" class="r"/>
+<text x="294" y="78">68 Ω</text>
+<use href="#ground" x="270" y="127"/>
+</g>
+</defs>
+<use href="#branch" x="290" y="238"/><use href="#branch" x="290" y="510"/>
+<text x="437" y="266" text-anchor="middle" class="dim">Q1</text>
+<text x="437" y="538" text-anchor="middle" class="dim">Q2</text>
+<path class="w" d="M290 238V510 M79 374H290 M220 374V444 M220 462V512 M800 238V510 M800 374H930 M948 374H1135V424 M1135 515V566"/>
+<text x="40" y="381">D9</text>
+<rect x="94" y="358" width="100" height="32" class="r"/><text x="144" y="382" text-anchor="middle">330 Ω</text>
+<g fill="#096f70"><circle cx="290" cy="374" r="7"/><circle cx="220" cy="374" r="7"/><circle cx="800" cy="374" r="7"/></g>
+<path stroke="#21394b" stroke-width="5" d="M195 444H245 M195 462H245 M930 345V403 M948 345V403"/>
+<text x="181" y="451" text-anchor="end">0.1 µF</text><text x="181" y="478" class="dim" text-anchor="end">104・無極性</text>
+<use href="#ground" x="220" y="512"/>
+<text x="939" y="311" text-anchor="middle">220 µF / 10 V以上</text>
+<text x="904" y="360" class="t red" text-anchor="middle">+</text><text x="975" y="360" class="t" text-anchor="middle">−</text>
+<text x="939" y="433" text-anchor="middle" class="dim">電解・帯側が右</text>
+<rect x="1040" y="424" width="190" height="91" rx="12" stroke="#233c50" stroke-width="3" fill="#f1f5f8"/>
+<text x="1135" y="457" text-anchor="middle">スピーカー</text><text x="1135" y="492" text-anchor="middle">8 Ω / 1 W</text>
+<text x="1154" y="414" class="red">+</text><text x="1154" y="542">−</text>
+<use href="#ground" x="1135" y="566"/>
+<rect x="846" y="114" width="399" height="159" rx="16" fill="#f1f5f8"/>
+<path d="M902 181V231M939 181V231M976 181V231" stroke="#748390" stroke-width="5"/>
+<rect x="877" y="125" rx="12" width="124" height="71" fill="#21394b"/>
+<text x="939" y="169" text-anchor="middle" style="fill:white;font-size:20px">C1815L</text>
+<g text-anchor="middle"><text x="902" y="256">E</text><text x="939" y="256">C</text><text x="976" y="256">B</text></g>
+<text x="1020" y="156">UTC製 TO-92</text><text x="1020" y="186" class="dim">平らな印字面が手前</text><text x="1020" y="214" class="dim">足は下向き</text><text x="1020" y="242" class="dim">Q1・Q2 共通の足順</text>
+<text x="40" y="740">すべての GND は UNO の GND へ。5V は UNO の 5V 端子へ。</text>
+<text x="40" y="775" class="dim">電源を切って配線。Q1とQ2のE同士は直結せず、各68 Ωを通して合流。中央のQ1・Q2は接続記号で、実際の足順は右上を参照。</text>
+</svg>
